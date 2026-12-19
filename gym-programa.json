@@ -1,0 +1,726 @@
+{
+  "id": "ponent-mini-pretemporada-2026-12-21_2027-01-09",
+  "titulo": "Mini pretemporada Ponent — gimnasio + acondicionamiento",
+  "version": 1,
+  "fechas": {
+    "inicio": "2026-12-21",
+    "fin": "2027-01-09",
+    "sinClub": {
+      "desde": "2026-12-21",
+      "hasta": "2027-01-01"
+    },
+    "descarga": {
+      "desde": "2027-01-02",
+      "hasta": "2027-01-03"
+    },
+    "vueltaAlClub": "2027-01-04",
+    "partidoDHB": "2027-01-09"
+  },
+  "principios": [
+    "Máximo 5 ejercicios básicos por sesión, con barra y mancuernas; la máquina es solo alternativa.",
+    "Corazón del plan: peso muerto con barra, press banca, dominadas, trabajo de tren superior y plancha/core en TODAS las sesiones.",
+    "Carga por RPE (1-10), dejando 1-3 repeticiones en reserva. Sin test de 1RM en este bloque.",
+    "Subir 2,5-5% solo si se completó todo con RPE menor al indicado y buena técnica; bajar 5-10% si la técnica se rompe.",
+    "Lesionado o en recuperación: no hace el plan general, trabaja con fisio/staff. Dolor agudo = parar y avisar."
+  ],
+  "semanas": [
+    {
+      "id": "S1",
+      "nombre": "Semana 1 — Carga moderada, sin club",
+      "desde": "2026-12-21",
+      "hasta": "2026-12-27",
+      "rpePrincipales": "6-7",
+      "nota": "Venimos del finde de partidos del 19-20: volumen moderado. El 25/12 es Navidad: si el gimnasio cierra, la C pasa al sábado 26 y ese día no se suma acondicionamiento."
+    },
+    {
+      "id": "S2",
+      "nombre": "Semana 2 — Carga principal (la más fuerte), sin club",
+      "desde": "2026-12-28",
+      "hasta": "2027-01-01",
+      "rpePrincipales": "7-8,5",
+      "nota": "La carga termina el 1/1. El 1/1 es Año Nuevo: si el gimnasio cierra, la C NO pasa al sábado 2 (descarga) ni se pega al jueves; esa semana quedan A+B."
+    },
+    {
+      "id": "descarga",
+      "nombre": "Descarga / recuperación",
+      "desde": "2027-01-02",
+      "hasta": "2027-01-03",
+      "nota": "Sin gimnasio pesado ni acondicionamiento fuerte. Descanso, paseo, movilidad suave. Nada de recuperar lo no hecho."
+    },
+    {
+      "id": "S3",
+      "nombre": "Semana 3 — Vuelta al club + puesta a punto",
+      "desde": "2027-01-04",
+      "hasta": "2027-01-09",
+      "rpePrincipales": "7 máximo en gimnasio",
+      "nota": "El gimnasio complementa al club, no compite: ningún gimnasio pesado en las 48 h previas al partido y nada que deje agujetas para el club."
+    }
+  ],
+  "reglasDiasFlexibles": {
+    "orden": "A → B → C, siempre en ese orden, los días que cada uno pueda.",
+    "minimoUtil": "2 gimnasios + 1 acondicionamiento por semana (sesiones A y B).",
+    "ideal": "3 gimnasios + 2 acondicionamientos por semana.",
+    "unDia": "Solo sesión A. No cambiarla por la C ni meter A+B juntas.",
+    "descanso": "Al menos un día entre sesiones pesadas de piernas.",
+    "noRecuperar": "No se recuperan sesiones perdidas pegándolas al día siguiente ni dos sesiones el mismo día. Si una semana salen 1-2 sesiones, la siguiente se empieza de nuevo por la A, sin deuda.",
+    "cierresFiestas": "Las sesiones se mueven dentro de la misma semana, nunca se duplican; si el movimiento no respeta el descanso, la sesión se saltea."
+  },
+  "grupos": {
+    "delanteros": {
+      "enfasis": "Piernas y cadera para scrum/maul, empuje y tirón, agarre y carries.",
+      "sesiones": {
+        "A": {
+          "nombre": "Sesión A — Peso muerto + empuje",
+          "ejercicios": [
+            {
+              "id": "peso-muerto",
+              "nombre": "Peso muerto con barra",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "4",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8,5",
+              "nota": "El básico central. Espalda neutra, barra pegada a las piernas, empuje del suelo. Sin test de máximo.",
+              "alternativa": "Trap bar (barra hexagonal) si la técnica desde el suelo no sale limpia"
+            },
+            {
+              "id": "press-banca",
+              "nombre": "Press banca",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8",
+              "nota": "Pies firmes, omóplatos apoyados, tocar el pecho sin rebotar. Con compañero o topes.",
+              "alternativa": "Press con mancuernas"
+            },
+            {
+              "id": "dominadas",
+              "nombre": "Dominadas",
+              "equipo": "barra de dominadas",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "5-8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "5-8",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Pecho arriba, sin patalear. Si no salen 5 limpias, banda de ayuda.",
+              "alternativa": "Jalón al pecho en máquina (solo como alternativa)"
+            },
+            {
+              "id": "press-militar",
+              "nombre": "Press militar con barra (tren superior)",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Glúteos y abdomen firmes, sin arquear la lumbar.",
+              "alternativa": "Press landmine o mancuernas si el hombro molesta"
+            },
+            {
+              "id": "plancha",
+              "nombre": "Plancha (core, activación total)",
+              "equipo": "peso corporal",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "30-40",
+                "unidad": "segundos"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "30-45",
+                "unidad": "segundos"
+              },
+              "rpe": "7",
+              "nota": "Activando todo el cuerpo: glúteos, abdomen y dorsales firmes, sin hundir la cadera. Calidad antes que segundos.",
+              "alternativa": "Dead bug o plancha lateral si la frontal molesta"
+            }
+          ]
+        },
+        "B": {
+          "nombre": "Sesión B — Pierna + tirón",
+          "ejercicios": [
+            {
+              "id": "sentadilla",
+              "nombre": "Sentadilla trasera o trap bar",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8,5",
+              "nota": "Tronco firme, rodillas en línea con los pies, bajar controlado y subir con intención.",
+              "alternativa": "Sentadilla goblet o prensa en máquina (solo como alternativa)"
+            },
+            {
+              "id": "remo-barra",
+              "nombre": "Remo con barra",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Espalda plana, tirar hacia la cadera/costillas, sin balancearse.",
+              "alternativa": "Remo con mancuerna apoyado o polea sentado"
+            },
+            {
+              "id": "press-inclinado-mancuernas",
+              "nombre": "Press inclinado con mancuernas",
+              "equipo": "mancuernas",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Banco a 30-45°, bajada controlada."
+            },
+            {
+              "id": "peso-muerto-rumano",
+              "nombre": "Peso muerto rumano",
+              "equipo": "barra",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Cadera hacia atrás, barra pegada, sentir isquios y glúteos, no la lumbar.",
+              "alternativa": "Rumano con mancuernas"
+            },
+            {
+              "id": "plancha",
+              "nombre": "Plancha (core, activación total)",
+              "equipo": "peso corporal",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "30-40",
+                "unidad": "segundos"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "30-45",
+                "unidad": "segundos"
+              },
+              "rpe": "7",
+              "nota": "Activando todo el cuerpo: glúteos, abdomen y dorsales firmes, sin hundir la cadera. Calidad antes que segundos.",
+              "alternativa": "Dead bug o plancha lateral si la frontal molesta"
+            }
+          ]
+        },
+        "C": {
+          "nombre": "Sesión C — Cuerpo completo, volumen controlado",
+          "ejercicios": [
+            {
+              "id": "peso-muerto",
+              "nombre": "Peso muerto con barra (más liviano y rápido)",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "4",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "4",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8",
+              "nota": "Mismo patrón que la A con menos carga y subida rápida. No es día de máximo.",
+              "alternativa": "Trap bar"
+            },
+            {
+              "id": "press-banca",
+              "nombre": "Press banca",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Técnica impecable, sin rebotar.",
+              "alternativa": "Press con mancuernas"
+            },
+            {
+              "id": "dominadas",
+              "nombre": "Dominadas",
+              "equipo": "barra de dominadas",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "5-8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6-8",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Segunda dosis semanal de tirón vertical.",
+              "alternativa": "Jalón al pecho en máquina (solo como alternativa)"
+            },
+            {
+              "id": "farmer-carry",
+              "nombre": "Farmer carry (caminata con peso en cada mano)",
+              "equipo": "mancuernas o kettlebells",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "30",
+                "unidad": "metros"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "40",
+                "unidad": "metros"
+              },
+              "rpe": "7-8",
+              "nota": "Agarre firme, hombros abajo, tronco quieto. Pensado para maul y contacto."
+            },
+            {
+              "id": "plancha",
+              "nombre": "Plancha (core, activación total)",
+              "equipo": "peso corporal",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "30-40",
+                "unidad": "segundos"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "30-45",
+                "unidad": "segundos"
+              },
+              "rpe": "7",
+              "nota": "Activando todo el cuerpo: glúteos, abdomen y dorsales firmes, sin hundir la cadera. Calidad antes que segundos.",
+              "alternativa": "Dead bug o plancha lateral si la frontal molesta"
+            }
+          ]
+        }
+      }
+    },
+    "backs": {
+      "enfasis": "Potencia, fuerza unilateral, cadena posterior y tren superior.",
+      "sesiones": {
+        "A": {
+          "nombre": "Sesión A — Peso muerto + potencia",
+          "ejercicios": [
+            {
+              "id": "peso-muerto",
+              "nombre": "Peso muerto con barra",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "4",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8,5",
+              "nota": "El básico central. Espalda neutra, barra pegada, empuje del suelo. Sin test de máximo.",
+              "alternativa": "Trap bar (barra hexagonal)"
+            },
+            {
+              "id": "press-banca",
+              "nombre": "Press banca",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8",
+              "nota": "Pies firmes, sin rebotar en el pecho. Con compañero o topes.",
+              "alternativa": "Press con mancuernas"
+            },
+            {
+              "id": "dominadas",
+              "nombre": "Dominadas",
+              "equipo": "barra de dominadas",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "5-8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6-8",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Tirón vertical para contacto y placaje. Banda de ayuda si hace falta.",
+              "alternativa": "Jalón al pecho en máquina (solo como alternativa)"
+            },
+            {
+              "id": "sentadilla-bulgara",
+              "nombre": "Sentadilla búlgara con mancuernas",
+              "equipo": "mancuernas",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "6 por pierna",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6 por pierna",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Fuerza a una pierna para correr y cambiar de dirección."
+            },
+            {
+              "id": "plancha",
+              "nombre": "Plancha (core, activación total)",
+              "equipo": "peso corporal",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "30-40",
+                "unidad": "segundos"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "30-45",
+                "unidad": "segundos"
+              },
+              "rpe": "7",
+              "nota": "Activando todo el cuerpo: glúteos, abdomen y dorsales firmes, sin hundir la cadera. Calidad antes que segundos.",
+              "alternativa": "Dead bug o plancha lateral si la frontal molesta"
+            }
+          ]
+        },
+        "B": {
+          "nombre": "Sesión B — Unilateral + tren superior",
+          "ejercicios": [
+            {
+              "id": "sentadilla",
+              "nombre": "Sentadilla trasera o trap bar",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 4,
+                "repeticiones": "5",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8,5",
+              "nota": "Subir con intención, 1-3 repeticiones en reserva.",
+              "alternativa": "Sentadilla goblet o prensa en máquina (solo como alternativa)"
+            },
+            {
+              "id": "press-inclinado-mancuernas",
+              "nombre": "Press inclinado con mancuernas",
+              "equipo": "mancuernas",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Banco a 30-45°, controlar la bajada."
+            },
+            {
+              "id": "remo-mancuerna",
+              "nombre": "Remo con mancuerna a un brazo",
+              "equipo": "mancuernas",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "8 por lado",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "10 por lado",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Tirar hacia la cadera apretando el omóplato, sin rotar.",
+              "alternativa": "Remo en polea sentado"
+            },
+            {
+              "id": "peso-muerto-rumano-una-pierna",
+              "nombre": "Peso muerto rumano a una pierna (mancuerna)",
+              "equipo": "mancuernas",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "6 por pierna",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6 por pierna",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7",
+              "nota": "Cadera atrás, pelvis de frente, lento y controlado."
+            },
+            {
+              "id": "plancha",
+              "nombre": "Plancha (core, activación total)",
+              "equipo": "peso corporal",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "30-40",
+                "unidad": "segundos"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "30-45",
+                "unidad": "segundos"
+              },
+              "rpe": "7",
+              "nota": "Activando todo el cuerpo: glúteos, abdomen y dorsales firmes, sin hundir la cadera. Calidad antes que segundos.",
+              "alternativa": "Dead bug o plancha lateral si la frontal molesta"
+            }
+          ]
+        },
+        "C": {
+          "nombre": "Sesión C — Cuerpo completo liviano",
+          "ejercicios": [
+            {
+              "id": "peso-muerto",
+              "nombre": "Peso muerto con barra (más liviano y rápido)",
+              "equipo": "barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "4",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "4",
+                "unidad": "repeticiones"
+              },
+              "rpe": "6-7 / 7-8",
+              "nota": "Menos carga, subida rápida. No es día de máximo.",
+              "alternativa": "Trap bar"
+            },
+            {
+              "id": "press-banca",
+              "nombre": "Press banca con mancuernas o barra",
+              "equipo": "mancuernas o barra",
+              "semana1": {
+                "series": 3,
+                "repeticiones": "8",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Variante con mancuernas si se quiere cuidar el hombro."
+            },
+            {
+              "id": "dominadas",
+              "nombre": "Dominadas",
+              "equipo": "barra de dominadas",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Segunda dosis semanal de tirón vertical.",
+              "alternativa": "Jalón al pecho en máquina (solo como alternativa)"
+            },
+            {
+              "id": "zancada-caminando",
+              "nombre": "Zancada caminando con mancuernas",
+              "equipo": "mancuernas",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "6 por pierna",
+                "unidad": "repeticiones"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "6 por pierna",
+                "unidad": "repeticiones"
+              },
+              "rpe": "7-8",
+              "nota": "Empujar con toda la planta del pie, tronco firme."
+            },
+            {
+              "id": "plancha",
+              "nombre": "Plancha (core, activación total)",
+              "equipo": "peso corporal",
+              "semana1": {
+                "series": 2,
+                "repeticiones": "30-40",
+                "unidad": "segundos"
+              },
+              "semana2": {
+                "series": 3,
+                "repeticiones": "30-45",
+                "unidad": "segundos"
+              },
+              "rpe": "7",
+              "nota": "Activando todo el cuerpo: glúteos, abdomen y dorsales firmes, sin hundir la cadera. Calidad antes que segundos.",
+              "alternativa": "Dead bug o plancha lateral si la frontal molesta"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "acondicionamientoSinClub": {
+    "cuando": "Semanas 1 y 2 (21 dic-1 ene): 2 sesiones cortas por semana, 25-35 min con calentamiento. Mínimo útil: 1.",
+    "ubicacion": "En días separados de la sesión pesada de piernas o al final de una sesión liviana. Nunca el día antes de piernas pesado. Ejemplo gym lun/mié/vie: acond. 1 al final de la B del miércoles y acond. 2 el sábado.",
+    "calentamiento": "5 min suave (trote/bici) + movilidad de tobillo y cadera + 2-3 progresiones cortas. Sin calentar no hay intervalos.",
+    "delanteros": [
+      {
+        "sesion": 1,
+        "nombre": "Intervalos 15 s",
+        "semana1": "2 bloques × 6 × (15 s fuerte / 30 s suave), 3 min suaves entre bloques",
+        "semana2": "2 bloques × 8 × (15 s fuerte / 20 s suave), 3 min suaves entre bloques",
+        "como": "Fuerte = RPE 7-8, rápido pero controlado, no sprint máximo. Suave = trote muy liviano o caminar."
+      },
+      {
+        "sesion": 2,
+        "nombre": "Repeticiones cortas",
+        "semana1": "8 × 40 m al 75-85%, pausa caminando de vuelta (60-90 s)",
+        "semana2": "10 × 50-60 m al 75-85%, pausa 60-75 s",
+        "como": "Pausa incompleta a propósito, como en el partido. Si la técnica se desarma, cortar."
+      }
+    ],
+    "backs": [
+      {
+        "sesion": 1,
+        "nombre": "Intervalos largos",
+        "semana1": "6 × 60 m a ritmo alto controlado (80-85%), pausa 90 s caminando",
+        "semana2": "7 × 70-80 m a ritmo alto controlado (80-85%), pausa 90 s caminando",
+        "como": "Ritmo alto pero repetible: la última repetición casi como la primera."
+      },
+      {
+        "sesion": 2,
+        "nombre": "Velocidad + cierre",
+        "semana1": "Aceleraciones 5 × 20 m con pausa completa (2-3 min) + 4 × 60 m al 75-80%, pausa 90 s",
+        "semana2": "Aceleraciones 6 × 20-30 m con pausa completa + 5 × 60-70 m al 75-80%, pausa 90 s",
+        "como": "Aceleraciones primero y solo estando fresco. Nada de velocidad máxima con fatiga."
+      }
+    ],
+    "alternativaSinCorrer": "Una de las dos sesiones puede ser bici, remo o elíptica con la misma estructura de intervalos por RPE (fuerte 7-8, suave 3-4), si hay molestia al correr o mal tiempo.",
+    "seguridad": "Dolor agudo (pinchazo en isquios, tendón, rodilla) = parar y avisar al staff/fisio. Superficie blanda si es posible; evitar correr fuerte sobre hormigón."
+  },
+  "puestaAPunto": {
+    "cuando": "Lunes 4 al sábado 9 de enero de 2027. NO se hacen A+B+C completas.",
+    "dias": [
+      {
+        "fecha": "2027-01-04",
+        "dia": "Lunes 4",
+        "que": "Gimnasio breve fuerza/potencia, volumen bajo (40-50 min, RPE 7 máximo): peso muerto o trap bar 3×4, press banca 3×4, dominadas/jalón 2×5, plancha 2×30 s. Ejercicios conocidos, sin excéntricos nuevos: no tiene que dejar agujetas."
+      },
+      {
+        "fecha": "2027-01-05",
+        "dia": "Martes 5",
+        "que": "Club. Contacto progresivo: técnica y control primero, nada a máxima intensidad el primer día."
+      },
+      {
+        "fecha": "2027-01-06",
+        "dia": "Miércoles 6",
+        "que": "Opcional muy corto o descanso, según cómo estén: solo si está fresco, 20 min movilidad + peso muerto liviano y rápido 2×3 + plancha. Si hay agujetas o carga del club, descanso."
+      },
+      {
+        "fecha": "2027-01-07",
+        "dia": "Jueves 7",
+        "que": "Club, contacto en aumento respecto del martes."
+      },
+      {
+        "fecha": "2027-01-08",
+        "dia": "Viernes 8",
+        "que": "Solo activación liviana 20-30 min: movilidad de cadera/tobillo/hombro, isométricos suaves de core/plancha, saltos bajos 2×3. Nada pesado: dentro de las 48 h previas al partido."
+      },
+      {
+        "fecha": "2027-01-09",
+        "dia": "Sábado 9",
+        "que": "PARTIDO DHB. Llegar fresco: dormir bien y comer normal vale más que cualquier sesión extra."
+      }
+    ],
+    "regla": "Ningún gimnasio pesado en las 48 h previas al partido, nada al fallo, nada de recuperar sesiones perdidas. Sin acondicionamiento extra si el club ya lo cubre."
+  },
+  "puntos": {
+    "gimnasio": 10,
+    "acondicionamiento": 8,
+    "activacion": 4,
+    "semanaCompleta": 10,
+    "mejoraMarcaPropia": 5,
+    "nota": "Ranking por puntos, nunca por kilos absolutos. Ver puntos.js."
+  }
+}
